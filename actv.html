@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript</title>
+    </head>
+    <body>
+        <button onclick="sorting()">sorted!</button>
+
+        <button onclick="reversing()">reversed!</button>
+
+        <p id="result"></p>
+
+        <script>
+
+            var days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday","Sunday"]
+
+            function sorting() {
+                days.sort()
+                document.getElementById("result").innerHTML = days
+            }
+
+            function reversing() {
+                days.reverse()
+                document.getElementById("result").innerHTML = days
+            }
+
+        </script>
+        
+    </body>
+    <button onclick="ascending()">ascending</button>
+
+    <button onclick="descending()">descending</button>
+
+    <p id="result"></p>
+
+    <script>
+        let numbers = [5, 3, 8, 1, 2]
+
+        document.getElementById("result").innerHTML = numbers
+
+        function ascending() {
+            numbers.sort(function(a, b) {
+                return a - b;
+            });
+            document.getElementById("result").innerHTML = numbers
+        }
+
+        function descending() {
+            numbers.sort(function(a, b) {
+                return b - a;
+            });
+            document.getElementById("result").innerHTML = numbers
+        }
+        
+    </script>
+
+
+    <body>
+        
+    </body>
+</html>
